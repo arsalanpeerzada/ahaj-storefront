@@ -135,7 +135,7 @@ export default function AboutPage() {
                   <h3 className="mt-5 font-display text-lg tracking-widest text-white uppercase">
                     {value.title}
                   </h3>
-                  <p className="mt-3 text-sm leading-relaxed text-zinc-500">
+                  <p className="mt-3 text-sm leading-relaxed text-zinc-300">
                     {value.description}
                   </p>
                 </div>
@@ -155,7 +155,7 @@ export default function AboutPage() {
                   <p className="font-display text-4xl text-[#C5A059] md:text-5xl">
                     {stat.number}
                   </p>
-                  <p className="mt-2 text-xs tracking-[0.15em] text-zinc-500 uppercase">
+                  <p className="mt-2 text-xs tracking-[0.15em] text-zinc-300 uppercase">
                     {stat.label}
                   </p>
                 </div>
@@ -172,7 +172,7 @@ export default function AboutPage() {
             <h2 className="font-display text-3xl tracking-wide text-white md:text-4xl">
               Find Your Signature Scent
             </h2>
-            <p className="mx-auto mt-4 max-w-md text-sm text-zinc-500">
+            <p className="mx-auto mt-4 max-w-md text-sm text-zinc-300">
               Browse our collection of 27 premium fragrances and discover the one that speaks to you.
             </p>
             <div className="mt-8">

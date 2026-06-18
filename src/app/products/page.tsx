@@ -24,7 +24,7 @@ export default function ProductsPage() {
           <h1 className="font-display text-4xl tracking-wide text-white md:text-5xl">
             Our Collection
           </h1>
-          <p className="mt-3 text-sm text-zinc-500">
+          <p className="mt-3 text-sm text-zinc-300">
             {products.length} premium fragrances. Find your signature scent.
           </p>
           <div className="mt-4 h-px w-16 bg-gradient-to-r from-[#C5A059] to-transparent" />

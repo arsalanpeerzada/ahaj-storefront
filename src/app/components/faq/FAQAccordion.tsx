@@ -61,7 +61,7 @@ export default function FAQAccordion() {
                   opacity: isOpen ? 1 : 0,
                 }}
               >
-                <p className="pb-5 text-sm leading-relaxed text-zinc-500">
+                <p className="pb-5 text-sm leading-relaxed text-zinc-300">
                   {item.answer}
                 </p>
               </div>

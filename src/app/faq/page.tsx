@@ -21,7 +21,7 @@ export default function FAQPage() {
             <h1 className="mt-3 font-display text-4xl tracking-wide text-white md:text-5xl">
               Frequently Asked Questions
             </h1>
-            <p className="mx-auto mt-4 max-w-md text-sm text-zinc-500">
+            <p className="mx-auto mt-4 max-w-md text-sm text-zinc-300">
               Everything you need to know about AHAJ Fragrances, ordering, and shipping.
             </p>
             <div className="mx-auto mt-4 h-px w-12 bg-gradient-to-r from-transparent via-[#C5A059] to-transparent" />
@@ -37,7 +37,7 @@ export default function FAQPage() {
             <h2 className="font-display text-2xl tracking-wide text-white">
               Still Have Questions?
             </h2>
-            <p className="mx-auto mt-3 max-w-md text-sm text-zinc-500">
+            <p className="mx-auto mt-3 max-w-md text-sm text-zinc-300">
               Can&apos;t find what you&apos;re looking for? We&apos;re always happy to help.
             </p>
             <div className="mt-6 flex flex-col items-center justify-center gap-4 sm:flex-row">

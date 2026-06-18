@@ -15,7 +15,7 @@ export default function ContactForm() {
     <form onSubmit={handleSubmit} className="space-y-6">
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
         <div>
-          <label htmlFor="contact-name" className="mb-2 block text-[11px] font-medium tracking-[0.15em] text-zinc-500 uppercase">
+          <label htmlFor="contact-name" className="mb-2 block text-[11px] font-medium tracking-[0.15em] text-zinc-300 uppercase">
             Name
           </label>
           <input
@@ -27,7 +27,7 @@ export default function ContactForm() {
           />
         </div>
         <div>
-          <label htmlFor="contact-email" className="mb-2 block text-[11px] font-medium tracking-[0.15em] text-zinc-500 uppercase">
+          <label htmlFor="contact-email" className="mb-2 block text-[11px] font-medium tracking-[0.15em] text-zinc-300 uppercase">
             Email
           </label>
           <input
@@ -40,7 +40,7 @@ export default function ContactForm() {
         </div>
       </div>
       <div>
-        <label htmlFor="contact-message" className="mb-2 block text-[11px] font-medium tracking-[0.15em] text-zinc-500 uppercase">
+        <label htmlFor="contact-message" className="mb-2 block text-[11px] font-medium tracking-[0.15em] text-zinc-300 uppercase">
           Message
         </label>
         <textarea

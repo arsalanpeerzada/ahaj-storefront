@@ -62,7 +62,7 @@ export default function ProductGrid({ initialProducts }: ProductGridProps) {
         </div>
 
         <div className="flex items-center gap-3">
-          <span className="text-[11px] tracking-wide text-zinc-500">
+          <span className="text-[11px] tracking-wide text-zinc-300">
             {filtered.length} fragrance{filtered.length !== 1 ? 's' : ''}
           </span>
           <select
@@ -87,7 +87,7 @@ export default function ProductGrid({ initialProducts }: ProductGridProps) {
 
       {filtered.length === 0 && (
         <div className="py-20 text-center">
-          <p className="text-zinc-500">No fragrances found in this category.</p>
+          <p className="text-zinc-300">No fragrances found in this category.</p>
         </div>
       )}
     </div>

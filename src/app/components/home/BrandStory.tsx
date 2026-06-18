@@ -35,7 +35,7 @@ export default function BrandStory() {
                 essence of the world&apos;s most iconic scents, reimagined in premium 50ML
                 Eau de Parfum bottles.
               </p>
-              <p className="mt-4 leading-relaxed text-zinc-500">
+              <p className="mt-4 leading-relaxed text-zinc-300">
                 From the smoky allure of King&apos;s Legacy to the floral elegance of Crystal
                 Bloom, every bottle tells a story. Our mission is simple: deliver uncompromising
                 quality at a price that makes luxury accessible to everyone.

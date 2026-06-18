@@ -53,7 +53,7 @@ export default function BrandPromise() {
                 <h3 className="mt-3 font-display text-sm tracking-widest text-white uppercase">
                   {feature.title}
                 </h3>
-                <p className="mt-1 text-[11px] tracking-wide text-zinc-500">
+                <p className="mt-1 text-[11px] tracking-wide text-zinc-300">
                   {feature.subtitle}
                 </p>
               </div>

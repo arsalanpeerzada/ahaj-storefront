@@ -56,7 +56,7 @@ export default function Testimonials() {
           {/* Author */}
           <div className="mt-6">
             <p className="font-medium text-[#C5A059]">{t.name}</p>
-            <p className="mt-1 text-xs text-zinc-500">{t.location}</p>
+            <p className="mt-1 text-xs text-zinc-300">{t.location}</p>
             <p className="mt-1 text-[10px] tracking-[0.2em] text-zinc-600 uppercase">
               {t.product}
             </p>

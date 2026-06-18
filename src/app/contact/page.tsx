@@ -59,7 +59,7 @@ export default function ContactPage() {
             <h1 className="mt-3 font-display text-4xl tracking-wide text-white md:text-5xl">
               Get in Touch
             </h1>
-            <p className="mx-auto mt-4 max-w-md text-sm text-zinc-500">
+            <p className="mx-auto mt-4 max-w-md text-sm text-zinc-300">
               Have a question about our fragrances? Want to place an order?
               Reach out to us through any of these channels.
             </p>
@@ -112,7 +112,7 @@ export default function ContactPage() {
         {/* Business Info */}
         <AnimatedSection>
           <div className="mt-16 text-center">
-            <div className="inline-flex items-center gap-6 rounded-sm border border-zinc-800/50 bg-[#0a0a0a] px-8 py-4 text-sm text-zinc-500">
+            <div className="inline-flex items-center gap-6 rounded-sm border border-zinc-800/50 bg-[#0a0a0a] px-8 py-4 text-sm text-zinc-300">
               <span>🕐 Mon-Sat, 10 AM - 8 PM PKT</span>
               <span className="h-4 w-px bg-zinc-800" />
               <span>🇵🇰 Based in Pakistan</span>
