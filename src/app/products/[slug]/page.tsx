@@ -39,12 +39,12 @@ export default async function ProductDetailPage({
     <div className="pt-28 pb-20">
       <div className="container-main">
         {/* Breadcrumb */}
-        <nav className="mb-10 flex items-center gap-2 text-[11px] tracking-wide text-zinc-600">
+        <nav className="mb-10 flex items-center gap-2 text-base tracking-wide text-zinc-500">
           <Link href="/" className="transition-colors hover:text-[#C5A059]">Home</Link>
           <span>/</span>
           <Link href="/products" className="transition-colors hover:text-[#C5A059]">Products</Link>
           <span>/</span>
-          <span className="text-zinc-400">{product.name}</span>
+          <span className="text-zinc-300">{product.name}</span>
         </nav>
 
         {/* Product Layout */}

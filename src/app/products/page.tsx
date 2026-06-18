@@ -13,10 +13,10 @@ export default function ProductsPage() {
     <div className="pt-28 pb-20">
       <div className="container-main">
         {/* Breadcrumb */}
-        <nav className="mb-8 flex items-center gap-2 text-[11px] tracking-wide text-zinc-600">
+        <nav className="mb-8 flex items-center gap-2 text-base tracking-wide text-zinc-500">
           <Link href="/" className="transition-colors hover:text-[#C5A059]">Home</Link>
           <span>/</span>
-          <span className="text-zinc-400">Products</span>
+          <span className="text-zinc-300">Products</span>
         </nav>
 
         {/* Heading */}
