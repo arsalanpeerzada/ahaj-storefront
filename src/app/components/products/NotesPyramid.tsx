@@ -52,12 +52,12 @@ export default function NotesPyramid({
           <div className="mt-0.5 text-[#C5A059]">{level.icon}</div>
           <div className="flex-1">
             <div className="flex items-center gap-3">
-              <span className="text-[10px] font-semibold tracking-[0.2em] text-[#C5A059] uppercase">
+              <span className="text-xs font-semibold tracking-[0.2em] text-[#C5A059] uppercase">
                 {level.label}
               </span>
-              <span className="text-[9px] tracking-wide text-zinc-600 italic">{level.desc}</span>
+              <span className="text-[11px] tracking-wide text-zinc-400 italic">{level.desc}</span>
             </div>
-            <p className="mt-1 text-sm text-zinc-300">
+            <p className="mt-1.5 text-base text-zinc-200">
               {level.notes.join(' · ')}
             </p>
           </div>

@@ -7,7 +7,7 @@ const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/collections/men', label: "Men" },
   { href: '/collections/women', label: "Women" },
-  { href: '/products', label: 'Shop All' },
+  { href: '/products', label: 'All Products' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
 ];
@@ -44,18 +44,18 @@ export default function Navbar() {
           {/* Logo */}
           <Link
             href="/"
-            className="font-display text-2xl tracking-[0.25em] text-[#C5A059] uppercase transition-opacity hover:opacity-80"
+            className="font-display text-3xl md:text-4xl tracking-[0.25em] text-[#C5A059] uppercase transition-opacity hover:opacity-80"
           >
             AHAJ
           </Link>
 
           {/* Desktop Nav */}
-          <div className="hidden items-center gap-10 md:flex">
+          <div className="hidden items-center gap-8 lg:gap-10 md:flex">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="relative text-[11px] font-medium tracking-[0.2em] text-zinc-400 uppercase transition-colors duration-300 hover:text-[#C5A059] after:absolute after:bottom-[-4px] after:left-0 after:h-[1px] after:w-0 after:bg-[#C5A059] after:transition-all after:duration-300 hover:after:w-full"
+                className="relative text-[13px] font-medium tracking-[0.15em] text-zinc-200 uppercase transition-colors duration-300 hover:text-[#C5A059] after:absolute after:bottom-[-4px] after:left-0 after:h-[1px] after:w-0 after:bg-[#C5A059] after:transition-all after:duration-300 hover:after:w-full"
               >
                 {link.label}
               </Link>
@@ -64,12 +64,6 @@ export default function Navbar() {
 
           {/* Right side */}
           <div className="flex items-center gap-4">
-            <Link
-              href="/products"
-              className="hidden text-[11px] font-medium tracking-[0.15em] text-[#C5A059] uppercase transition-opacity hover:opacity-70 sm:block"
-            >
-              Shop Now
-            </Link>
 
             {/* Mobile Hamburger */}
             <button

@@ -24,7 +24,7 @@ export default function HeroSection() {
       {/* Content */}
       <div className="relative z-20 mx-auto max-w-3xl px-6 text-center">
         {/* Tagline */}
-        <p className="animate-fade-in-up font-accent text-sm tracking-[0.35em] text-[#C5A059]/80 uppercase md:text-base">
+        <p className="animate-fade-in-up font-accent text-base tracking-[0.35em] text-[#C5A059] uppercase md:text-lg">
           Luxury in Every Note
         </p>
 
@@ -36,7 +36,7 @@ export default function HeroSection() {
         </h1>
 
         {/* Subtitle */}
-        <p className="animate-fade-in-up stagger-3 mx-auto mt-6 max-w-lg text-sm leading-relaxed text-zinc-400 md:text-base">
+        <p className="animate-fade-in-up stagger-3 mx-auto mt-6 max-w-lg text-base leading-relaxed text-zinc-300 md:text-lg">
           Premium 50ML Eau de Parfum collection. Inspired by the world&apos;s finest
           fragrances, crafted for the discerning individual.
         </p>
