@@ -48,29 +48,29 @@ export default function ProductCard({ product }: ProductCardProps) {
         {/* Content */}
         <div className="flex flex-1 flex-col p-5">
           {/* Scent family */}
-          <span className="text-[10px] font-medium tracking-[0.2em] text-[#C5A059]/50 uppercase">
+          <span className="text-[11px] font-medium tracking-[0.2em] text-[#C5A059] uppercase">
             {product.family}
           </span>
           {/* Name */}
-          <h3 className="mt-1.5 font-display text-lg tracking-wide text-[#F5F5F5]">
+          <h3 className="mt-1.5 font-display text-lg tracking-wide text-white">
             {product.name}
           </h3>
           {/* Inspired by */}
-          <p className="mt-0.5 font-accent text-xs italic text-zinc-500">
+          <p className="mt-1 font-accent text-sm italic text-zinc-300">
             Inspired by {product.inspiredBy}
           </p>
           {/* Top notes */}
-          <p className="mt-2 line-clamp-1 text-[11px] text-zinc-500">
+          <p className="mt-2 line-clamp-1 text-xs text-zinc-300">
             {product.topNotes.join(' · ')}
           </p>
           {/* Price + CTA */}
           <div className="mt-auto flex items-center justify-between pt-4">
-            <span className="text-base font-medium text-white">
+            <span className="text-lg font-medium text-white">
               {formatPrice(product.price)}
             </span>
             <button
               onClick={handleWhatsAppOrder}
-              className="rounded-sm bg-[#C5A059] px-4 py-2 text-[10px] font-semibold tracking-[0.1em] text-black uppercase transition-all duration-300 hover:bg-[#D4B87A] hover:shadow-[0_0_15px_rgba(197,160,89,0.3)]"
+              className="rounded-sm bg-[#C5A059] px-5 py-2.5 text-[11px] font-semibold tracking-[0.1em] text-black uppercase transition-all duration-300 hover:bg-[#D4B87A] hover:shadow-[0_0_15px_rgba(197,160,89,0.3)]"
             >
               Order Now
             </button>
